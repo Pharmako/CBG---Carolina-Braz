@@ -842,25 +842,34 @@ export default function App() {
 
         {/* ───────────────────────── BLOCO 2 — PREVENÇÃO E ACOLHIMENTO ───────────────────────── */}
         <section id="prevencao" className="bg-[#F7F5F0] px-6 py-24 text-[#111111] lg:px-10">
-          <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 lg:grid-cols-2 lg:gap-16">
-            {/* Esquerda — Foto de assinatura em moldura retangular deslocada */}
-            <div data-reveal className="mx-auto w-full max-w-[520px]">
-              <div className="relative aspect-[4/3] w-full">
-                <div
+          <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-16">
+            {/* Esquerda — Moldura de galeria simétrica (passepartout + cantoneiras) */}
+            <div data-reveal className="flex justify-center lg:col-span-5">
+              <div className="group relative w-full max-w-[450px] border border-[#71875A]/25 bg-white p-3.5 shadow-[0_22px_50px_-15px_rgba(21,33,20,0.12)] sm:p-4">
+                {/* Cantoneiras arquitetônicas simétricas */}
+                <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute -inset-2.5 translate-x-2.5 translate-y-2.5 border border-[#71875A]/55"
+                  className="pointer-events-none absolute -left-[1px] -top-[1px] h-5 w-5 border-l-2 border-t-2 border-[#71875A] transition-[width,height] duration-300 group-hover:h-7 group-hover:w-7"
                 />
-                <img
-                  src={SITE_IMAGES.signingDetail}
-                  alt="Mãos assinando documento jurídico em mesa de advocacia"
-                  loading="lazy"
-                  className="relative h-full w-full border border-[#111111]/10 object-cover shadow-lg"
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -bottom-[1px] -right-[1px] h-5 w-5 border-b-2 border-r-2 border-[#71875A] transition-[width,height] duration-300 group-hover:h-7 group-hover:w-7"
                 />
+
+                {/* Imagem com respiro uniforme nos 4 lados */}
+                <div className="relative aspect-[4/3] w-full overflow-hidden border border-[#152114]/10 bg-[#E4E9DD]/30">
+                  <img
+                    src={SITE_IMAGES.signingDetail}
+                    alt="Atendimento e análise documental"
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                  />
+                </div>
               </div>
             </div>
 
             {/* Direita — Copy preventiva + box de negativa */}
-            <div className="max-w-xl">
+            <div className="max-w-xl lg:col-span-7">
               <p
                 data-reveal
                 className="font-body text-xs font-bold uppercase tracking-[0.2em] text-[#71875A]"
@@ -1053,24 +1062,34 @@ export default function App() {
             {/* Parte 2: Sobre Carolina Braz */}
             <div
               id="sobre"
-              className="grid scroll-mt-24 grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16"
+              className="grid scroll-mt-24 grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16"
             >
-              <div data-reveal className="mx-auto w-full max-w-[380px]">
-                <div className="relative aspect-[4/5] w-full">
-                  <div
+              {/* Esquerda — Moldura de galeria simétrica em proporção vertical */}
+              <div data-reveal className="flex justify-center lg:col-span-5">
+                <div className="group relative w-full max-w-[390px] border border-[#71875A]/25 bg-white p-3.5 shadow-[0_22px_50px_-15px_rgba(21,33,20,0.12)] sm:p-4">
+                  {/* Cantoneiras arquitetônicas simétricas */}
+                  <span
                     aria-hidden="true"
-                    className="pointer-events-none absolute -inset-2.5 -translate-x-2.5 translate-y-2.5 border border-[#71875A]/45"
+                    className="pointer-events-none absolute -left-[1px] -top-[1px] h-5 w-5 border-l-2 border-t-2 border-[#71875A] transition-[width,height] duration-300 group-hover:h-7 group-hover:w-7"
                   />
-                  <img
-                    src={SITE_IMAGES.aboutPortrait}
-                    alt="Dra. Carolina Braz Gomes"
-                    loading="lazy"
-                    className="relative h-full w-full border border-[#111111]/10 object-cover object-[50%_18%] shadow-md"
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute -bottom-[1px] -right-[1px] h-5 w-5 border-b-2 border-r-2 border-[#71875A] transition-[width,height] duration-300 group-hover:h-7 group-hover:w-7"
                   />
+
+                  {/* Retrato com respiro uniforme nos 4 lados */}
+                  <div className="relative aspect-[3/4] w-full overflow-hidden border border-[#152114]/10 bg-[#E4E9DD]/30">
+                    <img
+                      src={SITE_IMAGES.aboutPortrait}
+                      alt="Dra. Carolina Braz Gomes"
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                    />
+                  </div>
                 </div>
               </div>
 
-              <div className="max-w-xl">
+              <div className="max-w-xl lg:col-span-7">
                 <p
                   data-reveal
                   className="font-body text-xs font-bold uppercase tracking-[0.2em] text-[#71875A]"
