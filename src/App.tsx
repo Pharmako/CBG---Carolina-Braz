@@ -5,7 +5,6 @@ import {
   Check,
   Eye,
   Menu,
-  MessageCircle,
   RotateCcw,
   Type,
   X,
@@ -19,10 +18,8 @@ const SITE_IMAGES = {
   aboutPortrait: '/images/sobre.jpeg',
   areaSaude:
     'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80',
-  areaAutonomia:
-    'https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80',
-  areaFamilias:
-    'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80',
+  areaAutonomia: '/images/autonomia-cuidado.jpeg',
+  areaFamilias: '/images/familias-sucessoes.jpeg',
 }
 
 const WHATSAPP_URL =
@@ -57,7 +54,7 @@ const AREAS = [
     num: '02',
     title: 'Autonomia e Cuidados Preventivos',
     image: SITE_IMAGES.areaAutonomia,
-    imageAlt: 'Caderno e anotações de planejamento preventivo e autonomia em saúde',
+    imageAlt: 'Pessoa idosa lendo documento com tranquilidade em casa, representando autonomia e cuidados preventivos',
     accentBorder: 'border-t-[#71875A]',
     bulletColor: 'bg-[#8FA876]',
     items: [
@@ -70,7 +67,7 @@ const AREAS = [
     num: '03',
     title: 'Direito das Famílias e Sucessões',
     image: SITE_IMAGES.areaFamilias,
-    imageAlt: 'Biblioteca jurídica clássica representando Direito das Famílias e Sucessões',
+    imageAlt: 'Atendimento domiciliar acolhedor em Direito das Famílias e Sucessões',
     accentBorder: 'border-t-[#DCD4E5]/75',
     bulletColor: 'bg-[#DCD4E5]',
     items: [
@@ -654,67 +651,27 @@ export default function App() {
                   style={{ animationDelay: '280ms' }}
                   className="animate-cbg-enter mt-5 max-w-xl font-body text-[0.98rem] font-light leading-[1.75] text-[#E4E9DD]/85 lg:text-[1.04rem]"
                 >
-                  Orientação, prevenção e planejamento. Atendimento jurídico especializado, técnico e
-                  individualizado em Direito do Paciente, Direito da Saúde e Direito das Famílias e
-                  Sucessões.
+                  Orientação, prevenção e planejamento. Atendimento jurídico especializado em Direito do
+                  Paciente, Direito da Saúde e Direito das Famílias e Sucessões.
                 </p>
 
-                {/* Duas colunas tipográficas limpas com filete vertical e ícones finos */}
+                {/* Itens de áreas de atuação — somente filete lateral fino e título */}
                 <div
                   style={{ animationDelay: '380ms' }}
                   className="animate-cbg-enter mt-8 grid max-w-xl grid-cols-1 gap-6 sm:grid-cols-2"
                 >
-                  {/* Item 01 — Saúde */}
-                  <div className="flex items-start gap-3 border-l-2 border-[#71875A]/70 pl-4">
-                    <svg
-                      className="mt-0.5 h-6 w-6 shrink-0 text-[#8FA876]"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      aria-hidden="true"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M12 3l7 3v5c0 4.97-3.05 9.18-7 10-3.95-.82-7-5.03-7-10V6l7-3z"
-                      />
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 8.5v5M9.5 11h5" />
-                    </svg>
-                    <div>
-                      <span className="block text-[10px] font-bold uppercase tracking-[0.18em] text-[#8FA876]">
-                        01 • Direito do Paciente e da Saúde
-                      </span>
-                      <span className="mt-1 block text-xs leading-relaxed text-[#E4E9DD]/75">
-                        Negativas assistenciais, medicamentos de alto custo e cirurgias
-                      </span>
-                    </div>
+                  {/* Item — Saúde */}
+                  <div className="flex items-center border-l-2 border-[#71875A]/70 py-1 pl-4">
+                    <span className="text-[11px] font-bold uppercase leading-snug tracking-[0.18em] text-[#8FA876]">
+                      Direito do Paciente e da Saúde
+                    </span>
                   </div>
 
-                  {/* Item 02 — Famílias */}
-                  <div className="flex items-start gap-3 border-l-2 border-[#DCD4E5]/45 pl-4">
-                    <svg
-                      className="mt-0.5 h-6 w-6 shrink-0 text-[#DCD4E5]"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.5"
-                      aria-hidden="true"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M17 20h4v-1.5a3.5 3.5 0 00-4.5-3.35M14 20H3v-1.5a4.5 4.5 0 019 0V20zm-5.5-9a3.5 3.5 0 100-7 3.5 3.5 0 000 7zm8 1a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"
-                      />
-                    </svg>
-                    <div>
-                      <span className="block text-[10px] font-bold uppercase tracking-[0.18em] text-[#DCD4E5]">
-                        02 • Direito das Famílias e Sucessões
-                      </span>
-                      <span className="mt-1 block text-xs leading-relaxed text-[#E4E9DD]/75">
-                        Curatela, inventários e planejamento sucessório
-                      </span>
-                    </div>
+                  {/* Item — Famílias */}
+                  <div className="flex items-center border-l-2 border-[#DCD4E5]/45 py-1 pl-4">
+                    <span className="text-[11px] font-bold uppercase leading-snug tracking-[0.18em] text-[#DCD4E5]">
+                      Direito das Famílias e Sucessões
+                    </span>
                   </div>
                 </div>
 
@@ -817,7 +774,7 @@ export default function App() {
                   MODALIDADE
                 </p>
                 <p className="mt-1 font-body text-xs font-light text-[#E4E9DD]/85">
-                  Presencial em Belo Horizonte e on-line no Brasil
+                  Presencial e domiciliar em Belo Horizonte e on-line no Brasil
                 </p>
               </div>
               <div className="py-2 md:px-6 md:py-1">
@@ -896,13 +853,22 @@ export default function App() {
                 data-reveal
                 className="my-7 border-l-4 border-[#71875A] bg-[#E4E9DD]/65 p-6"
               >
-                <h3 className="font-display text-base font-bold text-[#111111]">
-                  Recebeu uma negativa do plano de saúde?
-                </h3>
-                <p className="mt-2 font-body text-[0.95rem] leading-relaxed text-[#111111]/80">
-                  Teve a cobertura de um exame, medicamento, internação ou tratamento negada? A consulta
-                  jurídica permite compreender seus direitos, avaliar alternativas e definir os próximos passos
-                  com segurança.
+                <ul className="space-y-2 text-sm font-medium leading-snug text-[#262C25] sm:text-[15px]">
+                  <li className="flex items-start gap-2.5">
+                    <span className="font-bold text-[#71875A]">•</span>
+                    <span>Recebeu um diagnóstico desafiador?</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <span className="font-bold text-[#71875A]">•</span>
+                    <span>Dificuldades com o plano de saúde?</span>
+                  </li>
+                  <li className="flex items-start gap-2.5">
+                    <span className="font-bold text-[#71875A]">•</span>
+                    <span>Quer proteger suas relações e patrimônio ao envelhecer?</span>
+                  </li>
+                </ul>
+                <p className="mt-4 border-t border-[#71875A]/20 pt-3.5 text-sm leading-relaxed text-[#4A5048]">
+                  A consulta orienta seus direitos, alternativas e decisões.
                 </p>
               </aside>
 
@@ -920,7 +886,7 @@ export default function App() {
                     className="absolute inset-0 -z-10 -translate-x-[101%] bg-[#243522] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-0"
                   />
                   <span className="relative flex items-center gap-2.5">
-                    CONVERSAR SOBRE O MEU CASO
+                    AGENDAR ORIENTAÇÃO JURÍDICA ESPECIALIZADA
                     <ArrowUpRight
                       size={15}
                       strokeWidth={2}
@@ -1108,15 +1074,16 @@ export default function App() {
 
                 <div className="space-y-5 font-body text-base leading-[1.82] text-[#727272]">
                   <p data-reveal>
-                    À frente da CBG Advocacia, a Dra. Carolina Braz Gomes conduz um atendimento jurídico
-                    individualizado, pautado pela escuta qualificada, pelo rigor técnico e pelo respeito ao
-                    momento vivido por cada paciente e família.
+                    À frente da CBG Advocacia, conduz um atendimento jurídico individualizado, pautado pela
+                    escuta qualificada, pelo rigor técnico e pelo respeito ao momento vivido por cada paciente
+                    e família.
                   </p>
                   <p data-reveal className="text-[#111111]/85">
-                    Com atuação dedicada ao Direito do Paciente, Direito da Saúde e Direito das Famílias e
-                    Sucessões, seu trabalho une orientação preventiva, planejamento seguro e condução
-                    estratégica — seja diante de negativas assistenciais ou na estruturação de decisões de
-                    cuidado e patrimônio.
+                    Com 15 anos de experiência profissional em operadoras de planos de saúde, hospitais e
+                    outros estabelecimentos de saúde, sua atuação reúne conhecimento jurídico e visão
+                    estratégica do setor, com dedicação ao Direito do Paciente, Direito da Saúde e Direito das
+                    Famílias e Sucessões, aliando orientação preventiva, planejamento e condução de demandas
+                    administrativas e judiciais.
                   </p>
                 </div>
 
@@ -1134,7 +1101,7 @@ export default function App() {
                       className="absolute inset-0 -z-10 -translate-x-[101%] bg-[#152114] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-0"
                     />
                     <span className="relative flex items-center gap-2.5">
-                      FALAR COM A DRA. CAROLINA
+                      AGENDAR CONSULTA JURÍDICA
                       <ArrowUpRight
                         size={15}
                         strokeWidth={2}
@@ -1172,8 +1139,8 @@ export default function App() {
                 <div className="my-5 h-px w-14 bg-[#71875A]" aria-hidden="true" />
 
                 <p data-reveal className="font-body text-base font-light leading-relaxed text-[#E4E9DD]/85">
-                  Atendimento presencial em Belo Horizonte e on-line para todo o Brasil. Consulta remunerada e
-                  individualizada, mediante agendamento prévio.
+                  Atendimento presencial e domiciliar em Belo Horizonte e on-line para todo o Brasil. Consulta
+                  remunerada e individualizada, mediante agendamento prévio.
                 </p>
 
                 <div data-reveal className="mt-7">
@@ -1190,7 +1157,19 @@ export default function App() {
                       className="absolute inset-0 -z-10 -translate-x-[101%] bg-[#5E724A] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-0"
                     />
                     <span className="relative flex items-center gap-2.5">
-                      <MessageCircle size={16} strokeWidth={2} />
+                      <svg
+                        className="h-[18px] w-[18px] shrink-0"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.75"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" />
+                        <path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" />
+                      </svg>
                       FALAR NO WHATSAPP
                     </span>
                   </a>
@@ -1202,12 +1181,18 @@ export default function App() {
                 data-reveal
                 className="rounded-sm border border-[#71875A]/35 bg-[#1C2B1B] p-6 sm:p-7"
               >
-                <h3 className="font-display text-lg font-medium text-white">
-                  Já possui a documentação do caso?
+                <h3 className="font-display text-xl font-bold leading-snug text-white sm:text-2xl">
+                  Como iniciar seu atendimento jurídico?
                 </h3>
-                <p className="mt-2.5 font-body text-sm font-light leading-relaxed text-[#E4E9DD]/80">
-                  Caso prefira adiantar as informações do atendimento e o envio inicial de documentos, você
-                  também pode acessar a solicitação de agendamento.
+
+                <p className="mt-4 text-sm leading-relaxed text-[#E4E9DD]/80 sm:text-[15px]">
+                  Atendimento presencial, domiciliar e on-line, realizado mediante consulta jurídica remunerada
+                  e previamente agendada.
+                </p>
+
+                <p className="mt-3.5 text-sm leading-relaxed text-[#E4E9DD]/80 sm:text-[15px]">
+                  Preencha o formulário inicial para conhecer as condições de atendimento e prosseguir com a
+                  solicitação de agendamento.
                 </p>
                 <div className="mt-6">
                   <a
@@ -1217,7 +1202,7 @@ export default function App() {
                     rel="noopener noreferrer"
                     className="group inline-flex w-full items-center justify-center gap-2.5 rounded-sm border border-[#E4E9DD]/40 px-5 py-3 text-center text-xs font-bold uppercase tracking-[0.14em] text-white transition-colors hover:border-[#71875A] hover:bg-[#71875A]/20 sm:w-auto"
                   >
-                    PREENCHER FORMULÁRIO DE AGENDAMENTO
+                    SOLICITAR AGENDAMENTO
                     <ArrowUpRight
                       size={15}
                       strokeWidth={2}
